@@ -1,3 +1,10 @@
+### 2019-01-10
+Centrerade texten i cirklarna, fixade rätt färg på siffrorna. Adderade bilderna in i index och "flinga" fliken. Påbörjade Javascript. 
+
+Nästa gång ska jag få klart javascript på index samt att jag ska börja ordna "flinga" fliken och förhoppningsvis även få klart Javascripten där.
+
+Jag stötte på problem med att först fixa in bilderna. Jag ville först använda grid men det visade sig att flex var bättre. Sen stötte jag även på problem med Javascripten.
+
 ### 2018-12-20
 Gjort klart mappstruktur, skapat en start på css och htmls mobil verison. Fixat grid och börjar få en struktur på hemsidan. 
 
