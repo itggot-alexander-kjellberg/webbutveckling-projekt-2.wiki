@@ -1,3 +1,10 @@
+### 2019-01-17
+Gjorde klart javascripten på cirklarna. La till texten för footern.
+
+Nästa gång ska jag börja med flinga.html och se till så att bilderna kommer i rätt årdning och även börjas med denna sidans javascript
+
+Jag hade inga större problem mer än att jag behövde lite hjälp med hur man skulle tänka kring javascripten
+
 ### 2019-01-10
 Centrerade texten i cirklarna, fixade rätt färg på siffrorna. Adderade bilderna in i index och "flinga" fliken. Påbörjade Javascript. 
 
