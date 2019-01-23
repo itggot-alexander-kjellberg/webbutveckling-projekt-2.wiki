@@ -1,12 +1,9 @@
 ### 2019-01-23
-JS för flinga.
+Strukturerade klart layouten för index för desktop. Påbörjade på hur javascripten för flinga ska se ut. Gjorde layouten för flinga.html's desktop.
 
-### 2019-01-23
-Strukturerade klart layouten för index för desktop
+Nästa gång ska jag centrera granen samt fixa fixed/sticky på skuggan. Anledningen att jag inte gjorde det som jag skrev att jag skulle göra denna gången var för att tiden började ta slut så jag fick prioritera att ha en mobile och en desktop istället för två mobile. Jag göra klart javascripten på flinga.html 
 
-Nästa gång ska jag centrera granen samt fixa fixed/sticky på skuggan. Anledningen att jag inte gjorde det som jag skrev att jag skulle göra denna gången var för att tiden började ta slut så jag fick prioritera att ha en mobile och en desktop istället för två mobile.
-
-Jag stötte på problem med att centrera granen och sen stötte jag på problem när jag skulle ge skuggan position: fixed/sticky;
+Jag stötte på problem med att centrera granen och sen stötte jag på problem när jag skulle ge skuggan position: fixed/sticky;. Stötte på problem med javascripten för flinga.html
 
 ### 2019-01-17
 Gjorde klart javascripten på cirklarna. La till texten för footern.
