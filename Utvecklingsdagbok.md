@@ -1,3 +1,10 @@
+### 2019-01-23
+Strukturerade klart layouten för index för desktop
+
+Nästa gång ska jag centrera granen samt fixa fixed/sticky på skuggan. Anledningen att jag inte gjorde det som jag skrev att jag skulle göra denna gången var för att tiden började ta slut så jag fick prioritera att ha en mobile och en desktop istället för två mobile.
+
+Jag stötte på problem med att centrera granen och sen stötte jag på problem när jag skulle ge skuggan position: fixed/sticky;
+
 ### 2019-01-17
 Gjorde klart javascripten på cirklarna. La till texten för footern.
 
