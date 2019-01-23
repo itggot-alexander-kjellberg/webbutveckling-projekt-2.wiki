@@ -1,4 +1,7 @@
 ### 2019-01-23
+JS för flinga.
+
+### 2019-01-23
 Strukturerade klart layouten för index för desktop
 
 Nästa gång ska jag centrera granen samt fixa fixed/sticky på skuggan. Anledningen att jag inte gjorde det som jag skrev att jag skulle göra denna gången var för att tiden började ta slut så jag fick prioritera att ha en mobile och en desktop istället för två mobile.
