@@ -3,6 +3,8 @@ Centerade granen samt gav skuggan position: fixed;. Jag gjorde klart javascripte
 
 Jag hade inga direkta problem denna gången
 
+Anledningen att det inte finns några psd filer var för att jag glömde spara dem. Jag kan dock photoshopa så jag lägger in lite som jag tidigare photoshopat i psd mappen
+
 ### 2019-01-23
 Strukturerade klart layouten för index för desktop. Påbörjade på hur javascripten för flinga ska se ut. Gjorde layouten för flinga.html's desktop.
 
