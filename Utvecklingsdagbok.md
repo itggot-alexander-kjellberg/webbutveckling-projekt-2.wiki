@@ -1,3 +1,8 @@
+### 2019-01-24
+Centerade granen samt gav skuggan position: fixed;. Jag gjorde klart javascripten på flinga.html. Allt är nu klart så allt som jag lägger till nu är extra utöver original idéen
+
+Jag hade inga direkta problem denna gången
+
 ### 2019-01-23
 Strukturerade klart layouten för index för desktop. Påbörjade på hur javascripten för flinga ska se ut. Gjorde layouten för flinga.html's desktop.
 
